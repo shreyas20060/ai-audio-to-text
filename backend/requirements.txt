@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+celery
+redis
+openai-whisper
+moviepy
+ffmpeg-python
+python-multipart
